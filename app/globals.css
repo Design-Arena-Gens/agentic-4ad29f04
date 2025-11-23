@@ -1,0 +1,33 @@
+:root {
+  --bg: #f8f7fb;
+  --surface: #ffffff;
+  --border: #e2e0f0;
+  --accent-900: #2c1f55;
+  --accent-800: #41307f;
+  --accent-700: #5846b0;
+  --accent-500: #7b61ff;
+  --text-normal: #2f2a44;
+  --text-muted: #605e75;
+  --shadow-lg: 0 18px 45px rgba(47, 42, 68, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Cairo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text-normal);
+}
+
+main {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
